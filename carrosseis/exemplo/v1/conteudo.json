@@ -1,0 +1,37 @@
+{
+ "tema": "exemplo",
+ "formato": "checklist",
+ "foco": "dica",
+ "status": "exemplo",
+ "legenda": "Cliente sumiu sem pagar? Faça isso antes da próxima entrega.\n\n1. Peça sinal.\n2. Combine por escrito.\n3. Guarde o comprovante.\n\nFonte: exemplo de demonstração.\n\nVocê pede sinal? Comenta aqui.\n#pequenosnegocios",
+ "slides": [
+  {
+   "chamada": "Antes da próxima entrega",
+   "titulo": "Cliente sumiu **sem pagar?**",
+   "texto": "3 passos para não acontecer de novo.",
+   "escuro": true
+  },
+  {
+   "chamada": "Passo 1",
+   "titulo": "Peça **sinal**",
+   "texto": "Metade antes de começar protege o seu caixa."
+  },
+  {
+   "chamada": "Passo 2",
+   "titulo": "Combine **por escrito**",
+   "texto": "Uma mensagem com preço, prazo e o que está incluído já vale."
+  },
+  {
+   "chamada": "Passo 3",
+   "titulo": "Guarde o **comprovante**",
+   "caixa": "Print da conversa + recibo",
+   "caixa_apoio": "numa pasta por cliente"
+  },
+  {
+   "chamada": "Salve para consultar",
+   "titulo": "Você **pede sinal?**",
+   "texto": "Conta aqui embaixo.",
+   "escuro": true
+  }
+ ]
+}

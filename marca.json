@@ -1,0 +1,38 @@
+{
+ "_leia": [
+  "Configuração da sua marca. É o único arquivo que você precisa editar para começar.",
+  "nome, nicho, publico, produto, funcoes e tom: o agente da pauta lê para escrever. Em funcoes, só o que o produto faz de verdade.",
+  "logo: caminho dentro de public/. cores: troca qualquer cor da paleta pelo nome (Blender, Remotion e carrossel).",
+  "fecho: cartão final padrão do Reel (o plano pode trocar em tela.fecho). aviso: texto pequeno no cartão final.",
+  "legenda_obrigatoria: trechos que toda legenda precisa ter (o portão reprova sem eles).",
+  "referencias: perfis do Instagram do seu nicho que o motor viral acompanha (sem @).",
+  "horarios: hora de publicar cada tipo de peça. fontes_confiaveis: onde o agente confere fatos e números."
+ ],
+ "nome": "Minha Marca",
+ "nicho": "pequenos negócios que querem vender mais",
+ "publico": "donos de pequenos negócios, com pouco tempo e sem equipe de marketing",
+ "produto": "descreva aqui, numa frase, o que a sua marca oferece",
+ "funcoes": [
+  "função real do produto, já conferida",
+  "outra função real"
+ ],
+ "tom": "direto, simples, sem jargão, com exemplos do dia a dia",
+ "logo": "marca/logo.svg",
+ "cores": {
+  "primaria": "#3F3D99",
+  "tinta": "#1E1B3A",
+  "acento": "#FF8F6B",
+  "pastel": "#F1F0FA",
+  "marfim": "#FAF7F2"
+ },
+ "fecho": {
+  "titulo": "E você, já passou por isso?",
+  "destaque": "Conta aqui embaixo.",
+  "botao": "Comenta aqui"
+ },
+ "aviso": "Personagens fictícios. Vozes sintéticas. Informação geral.",
+ "legenda_obrigatoria": ["Fonte"],
+ "referencias": ["perfil_do_nicho_1", "perfil_do_nicho_2"],
+ "horarios": {"reel": "12:00", "carrossel": "18:00"},
+ "fontes_confiaveis": ["sites oficiais do governo", "órgãos e entidades do seu setor"]
+}

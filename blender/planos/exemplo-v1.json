@@ -1,0 +1,41 @@
+{
+  "id": "exemplo-v1",
+  "status": "exemplo",
+  "modelo": "dialogo",
+  "formato": "9:16",
+  "amostras": 64,
+  "motor": "eevee",
+  "dinamico": true,
+  "cenario": "casa_noite",
+  "arco": "virada-depois-do-erro",
+  "foco": "dinheiro",
+  "episodio": {
+    "n": 1,
+    "liga": "abre a série: o Beto entregou o bolo e o cliente sumiu sem pagar",
+    "gancho": "o Beto vai cobrar o cliente sumido: e se ele aparecer?"
+  },
+  "dados": {
+    "roteiro": "roteiros/exemplo/v1/locucao.json",
+    "voz": "exemplo",
+    "ritmo": 1.2,
+    "elenco": [
+      "lia",
+      "beto"
+    ]
+  },
+  "tela": {
+    "titulo": "Entregou sem sinal?",
+    "chave": [
+      "pagar",
+      "metade",
+      "confiei",
+      "caixa"
+    ],
+    "fonte": "Exemplo de demonstração, sem dado real.",
+    "fecho": {
+      "titulo": "Você pede sinal?",
+      "destaque": "Sim ou não?",
+      "botao": "Comenta aqui"
+    }
+  }
+}

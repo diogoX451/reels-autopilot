@@ -1,0 +1,311 @@
+{
+ "_leia": [
+  "Rosto das personagens (pedido de 14/12/2026: o público pediu olhos e boca; o usuário pediu rosto melhor e ajustável).",
+  "Mude um número e confira em ~1 min: python3 scripts/rosto_folha.py [lia] [beto]  ->  out/rosto-folha.png",
+  "Medidas em metros, no espaço da cabeça (x para o lado, y para cima a partir do pescoço). O crânio tem ~0,25 m de largura.",
+  "olho: largura/altura/profundidade são os raios do globo; fundo = quanto do globo fica dentro da cabeça (0..1);",
+  "  iris = raio da íris em fração do globo; pupila = fração da íris; brilho = tamanho do reflexo; foco = distância (m) em que os dois olhos se cruzam (menor = mais vesgo).",
+  "palpebra: cima/baixo = altura da borda aberta (-1 fecha embaixo, 1 em cima); cilios = espessura (0 = sem); ponta = cílio puxado no canto.",
+  "boca: largura = meia largura; abertura = altura com a boca toda aberta; fresta = linha escura da boca fechada;",
+  "  cima = parte da abertura que sobe o lábio de cima; labio = espessura; volume = quanto o lábio salta; sorriso = quanto os cantos sobem.",
+  "emocoes: sobe/inclina = sobrancelha (inclina > 0 preocupada, < 0 brava); olho = abertura (1 normal); baixo = pálpebra de baixo sobe (sorriso nos olhos);",
+  "  curva = cantos da boca (-1 triste, 1 sorriso); abre = boca entreaberta calada; redonda = essa abertura em 'o'.",
+  "visemas: formas de boca do Rhubarb Lip Sync (A-H, X = repouso), escolhidas pela voz; abre/largura/dentes/lingua/bico em fração.",
+  "personagem novo = uma entrada em \"personagens\" com \"nome\", \"base\" (lia ou beto) e só o que muda; \"corpo\" troca pele, cabelo, roupa e escala (chaves de ESTILOS em personagens.py). Use no diálogo com plano.dados.elenco e confira com python3 scripts/rosto_folha.py <nome>."
+ ],
+ "personagens": {
+  "lia": {
+   "olho": {
+    "x": 0.045,
+    "y": 0.11,
+    "largura": 0.0215,
+    "altura": 0.0255,
+    "profundidade": 0.017,
+    "fundo": 0.42,
+    "iris": 0.62,
+    "pupila": 0.52,
+    "brilho": 0.15,
+    "branco": "#F7F2E8",
+    "iris_cor": "#4F7A3A",
+    "pupila_cor": "#120A08",
+    "foco": 1.0
+   },
+   "palpebra": {
+    "cima": 0.72,
+    "baixo": -0.78,
+    "cilios": 0.07,
+    "ponta": 1.0
+   },
+   "sobrancelha": {
+    "x": 0.049,
+    "y": 0.161,
+    "comprimento": 0.038,
+    "espessura": 0.0054,
+    "arco": 0.0045,
+    "cor": null
+   },
+   "nariz": {
+    "y": 0.08,
+    "largura": 0.016,
+    "altura": 0.013,
+    "saliencia": 0.012
+   },
+   "bochecha": {
+    "x": 0.074,
+    "y": 0.064,
+    "cor": "#D98A72",
+    "forca": 0.6
+   },
+   "boca": {
+    "y": 0.051,
+    "largura": 0.031,
+    "abertura": 0.03,
+    "fresta": 0.0012,
+    "cima": 0.3,
+    "labio": 0.0042,
+    "volume": 0.0024,
+    "sorriso": 0.011,
+    "labio_cor": "#A85A4E",
+    "interior": "#3E1618",
+    "dentes": "#FAF7F2",
+    "lingua": "#C4605A"
+   },
+   "nome": "Lia"
+  },
+  "beto": {
+   "olho": {
+    "x": 0.046,
+    "y": 0.11,
+    "largura": 0.02,
+    "altura": 0.0235,
+    "profundidade": 0.016,
+    "fundo": 0.44,
+    "iris": 0.6,
+    "pupila": 0.52,
+    "brilho": 0.15,
+    "branco": "#F5F0E6",
+    "iris_cor": "#3A2216",
+    "pupila_cor": "#0E0806",
+    "foco": 1.0
+   },
+   "palpebra": {
+    "cima": 0.66,
+    "baixo": -0.8,
+    "cilios": 0.04,
+    "ponta": 0.0
+   },
+   "sobrancelha": {
+    "x": 0.05,
+    "y": 0.16,
+    "comprimento": 0.041,
+    "espessura": 0.0072,
+    "arco": 0.003,
+    "cor": null
+   },
+   "nariz": {
+    "y": 0.079,
+    "largura": 0.019,
+    "altura": 0.015,
+    "saliencia": 0.014
+   },
+   "bochecha": {
+    "x": 0.075,
+    "y": 0.064,
+    "cor": "#B5694A",
+    "forca": 0.35
+   },
+   "boca": {
+    "y": 0.05,
+    "largura": 0.032,
+    "abertura": 0.03,
+    "fresta": 0.0012,
+    "cima": 0.3,
+    "labio": 0.0042,
+    "volume": 0.002,
+    "sorriso": 0.01,
+    "labio_cor": "#7A4433",
+    "interior": "#33130F",
+    "dentes": "#FAF7F2",
+    "lingua": "#B8574F"
+   },
+   "nome": "Beto"
+  },
+  "nico": {
+   "nome": "Seu Nico",
+   "base": "beto",
+   "papel": "exemplo de personagem novo feito só com dados (base beto)",
+   "corpo": {
+    "pele": "#C99572",
+    "cabelo": "#B8B2A8",
+    "blusa": "#DEDCF3",
+    "gola": "#BDB9E3",
+    "calca": "#3E4A5C",
+    "cinto": "#2E2620",
+    "sapato": "#2E2620",
+    "manga_curta": false,
+    "escala": 1.02
+   },
+   "sobrancelha": {
+    "cor": "#9C968C"
+   }
+  }
+ },
+ "emocoes": {
+  "neutra": {
+   "sobe": 0.0,
+   "inclina": 0.0,
+   "olho": 1.0,
+   "baixo": 0.0,
+   "curva": 0.25,
+   "abre": 0.0,
+   "redonda": 0.0
+  },
+  "feliz": {
+   "sobe": 0.004,
+   "inclina": 0.0,
+   "olho": 0.92,
+   "baixo": 0.55,
+   "curva": 1.0,
+   "abre": 0.45,
+   "redonda": 0.0
+  },
+  "orgulho": {
+   "sobe": 0.002,
+   "inclina": 0.05,
+   "olho": 0.85,
+   "baixo": 0.35,
+   "curva": 0.75,
+   "abre": 0.0,
+   "redonda": 0.0
+  },
+  "triste": {
+   "sobe": 0.002,
+   "inclina": 0.45,
+   "olho": 0.72,
+   "baixo": 0.1,
+   "curva": -0.8,
+   "abre": 0.0,
+   "redonda": 0.0
+  },
+  "preocupada": {
+   "sobe": 0.006,
+   "inclina": 0.35,
+   "olho": 1.0,
+   "baixo": 0.0,
+   "curva": -0.35,
+   "abre": 0.12,
+   "redonda": 0.0
+  },
+  "surpresa": {
+   "sobe": 0.012,
+   "inclina": 0.0,
+   "olho": 1.35,
+   "baixo": -0.2,
+   "curva": 0.0,
+   "abre": 0.75,
+   "redonda": 1.0
+  },
+  "brava": {
+   "sobe": -0.005,
+   "inclina": -0.5,
+   "olho": 0.8,
+   "baixo": 0.3,
+   "curva": -0.5,
+   "abre": 0.0,
+   "redonda": 0.0
+  },
+  "determinada": {
+   "sobe": -0.002,
+   "inclina": -0.2,
+   "olho": 0.92,
+   "baixo": 0.2,
+   "curva": 0.2,
+   "abre": 0.0,
+   "redonda": 0.0
+  }
+ },
+ "emocao_da_pose": {
+  "comemora": "feliz",
+  "esperanca": "orgulho",
+  "susto": "surpresa",
+  "semGraca": "preocupada",
+  "esfregaOlhos": "triste",
+  "paralisada": "triste",
+  "aponta": "determinada",
+  "olhaCelular": "neutra"
+ },
+ "visemas": {
+  "X": {
+   "som": "repouso",
+   "abre": 0.0,
+   "largura": 1.0,
+   "dentes": 0.0,
+   "lingua": 0.0,
+   "bico": 0.0
+  },
+  "A": {
+   "som": "m b p",
+   "abre": 0.0,
+   "largura": 0.9,
+   "dentes": 0.0,
+   "lingua": 0.0,
+   "bico": 0.25
+  },
+  "B": {
+   "som": "s t k (dentes)",
+   "abre": 0.25,
+   "largura": 1.05,
+   "dentes": 0.8,
+   "lingua": 0.0,
+   "bico": 0.0
+  },
+  "C": {
+   "som": "é ê",
+   "abre": 0.5,
+   "largura": 1.05,
+   "dentes": 0.35,
+   "lingua": 0.1,
+   "bico": 0.0
+  },
+  "D": {
+   "som": "a",
+   "abre": 1.0,
+   "largura": 1.0,
+   "dentes": 0.22,
+   "lingua": 0.25,
+   "bico": 0.0
+  },
+  "E": {
+   "som": "ó",
+   "abre": 0.55,
+   "largura": 0.72,
+   "dentes": 0.15,
+   "lingua": 0.1,
+   "bico": 0.5
+  },
+  "F": {
+   "som": "u ô",
+   "abre": 0.25,
+   "largura": 0.5,
+   "dentes": 0.0,
+   "lingua": 0.0,
+   "bico": 1.0
+  },
+  "G": {
+   "som": "f v",
+   "abre": 0.2,
+   "largura": 0.95,
+   "dentes": 0.9,
+   "lingua": 0.0,
+   "bico": 0.0
+  },
+  "H": {
+   "som": "l",
+   "abre": 0.6,
+   "largura": 1.0,
+   "dentes": 0.25,
+   "lingua": 0.5,
+   "bico": 0.0
+  }
+ }
+}

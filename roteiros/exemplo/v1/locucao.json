@@ -1,0 +1,59 @@
+[
+ {
+  "quem": "beto",
+  "voz": "flux-mateus-pt",
+  "pose": "susto",
+  "plano": "atras_perto",
+  "texto": "Lia, o cliente sumiu / sem pagar!",
+  "efeitos": [
+   "papelada"
+  ],
+  "punch": "pagar",
+  "reacao": {
+   "lia": "semGraca"
+  },
+  "reacao_emocao": {
+   "lia": "preocupada"
+  }
+ },
+ {
+  "quem": "lia",
+  "voz": "flux-bianca-pt",
+  "pose": "explica",
+  "plano": "atras",
+  "texto": "Você pediu sinal? / Pelo menos metade?",
+  "punch": "metade",
+  "emocao": "determinada",
+  "reacao": {
+   "beto": "neutra"
+  }
+ },
+ {
+  "quem": "beto",
+  "voz": "flux-mateus-pt",
+  "pose": "explicaDuas",
+  "plano": "frente_baixo",
+  "texto": "Não pedi nada. / Confiei.",
+  "punch": "confiei",
+  "emocao": "triste"
+ },
+ {
+  "quem": "lia",
+  "voz": "flux-bianca-pt",
+  "pose": "aponta",
+  "plano": "barra",
+  "texto": "Sinal protege / o seu caixa.",
+  "efeitos": [
+   "barra"
+  ],
+  "punch": "caixa"
+ },
+ {
+  "quem": "lia",
+  "voz": "flux-bianca-pt",
+  "pose": "neutra",
+  "plano": "dupla",
+  "texto": "Você pede sinal? / Sim ou não? / Comenta aqui.",
+  "pausa": 0.3
+ }
+]

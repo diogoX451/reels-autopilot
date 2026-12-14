@@ -1,0 +1,16 @@
+# segredos: nunca vão para o git
+.env
+.env.*
+!.env.example
+
+# gerados
+node_modules/
+out/
+public/blender/
+public/voz/
+public/sons/
+motor-viral/
+carrosseis/*/v*/exportados/
+__pycache__/
+*.pyc
+*.log

@@ -1,0 +1,43 @@
+{
+ "_leia": [
+  "Bíblia da série. Cada Reel de diálogo é um episódio: retoma o 'gancho' do anterior, resolve uma lição e deixa um gancho novo.",
+  "O agente da pauta lê antes de escrever e, depois de pôr o Reel na fila, acrescenta o episódio e atualiza os fios.",
+  "Personagem novo: entra aqui e em blender/rosto.json (nome, base, corpo). No máximo 1 estreia por episódio."
+ ],
+ "titulo": "A cozinha da Lia",
+ "premissa": "Lia faz bolos por encomenda na cozinha de casa e Beto, o vizinho, faz as entregas de bicicleta. Cada episódio é um tropeço do negócio e uma lição prática.",
+ "temporada": {
+  "n": 1,
+  "arco": "Do calote ao caixa organizado.",
+  "rumo": "Cobrar o cliente, fixar preço, primeira encomenda grande, contratar ajuda."
+ },
+ "personagens": {
+  "lia": {
+   "nome": "Lia",
+   "papel": "confeiteira",
+   "quer": "viver dos bolos sem perder dinheiro",
+   "jeito": "caprichosa, faz conta de tudo"
+  },
+  "beto": {
+   "nome": "Beto",
+   "papel": "entregador, vizinho da Lia",
+   "quer": "ganhar mais por entrega",
+   "jeito": "animado, confia demais"
+  },
+  "nico": {
+   "nome": "Nico",
+   "papel": "cliente antigo e exigente",
+   "quer": "prazo e preço",
+   "jeito": "calmo; ainda não estreou"
+  }
+ },
+ "ideias_de_personagens": [
+  "a irmã da Lia, que cuida das redes",
+  "uma confeiteira concorrente do bairro",
+  "o dono da padaria da esquina"
+ ],
+ "episodios": [],
+ "fios_abertos": [
+  "o cliente que sumiu sem pagar o bolo"
+ ]
+}
